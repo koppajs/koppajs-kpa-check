@@ -14,6 +14,10 @@ not every internal refactor.
 
 This section is intentionally empty.
 
+## [0.2.3]
+
+- Validate CLI integration against Core 3.1.0 and Router 0.2.0. Runtime dependencies and CLI behavior are unchanged.
+
 ## [0.2.2]
 
 - Use English for CLI errors, summaries, repository checks, and diagnostic fixtures

@@ -19,8 +19,8 @@ and validates.
 The integration fixture in `src/test/unit/ecosystem.test.ts` validates the same
 application through CLI diagnostics and a real Vite production build with:
 
-- `@koppajs/koppajs-core` 3.0.12
-- `@koppajs/koppajs-router` 0.1.9
+- `@koppajs/koppajs-core` 3.1.0
+- `@koppajs/koppajs-router` 0.2.0
 - `@koppajs/koppajs-vite-plugin` 2.0.1
 - `@koppajs/koppajs-language-core` 0.2.2
 - Vite 8.3.5
