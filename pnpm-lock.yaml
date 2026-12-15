@@ -16,11 +16,11 @@ importers:
         version: 0.2.2
     devDependencies:
       '@koppajs/koppajs-core':
-        specifier: ^3.0.12
-        version: 3.0.12
+        specifier: ^3.1.0
+        version: 3.1.0
       '@koppajs/koppajs-router':
-        specifier: ^0.1.9
-        version: 0.1.9
+        specifier: ^0.2.0
+        version: 0.2.0
       '@koppajs/koppajs-vite-plugin':
         specifier: ^2.0.1
         version: 2.0.1(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(sass@1.107.1))
@@ -285,16 +285,16 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@koppajs/koppajs-core@3.0.12':
-    resolution: {integrity: sha512-kN+tLvWcWwH2YamZKGXMI02XwjZ0c+4UQI9hDyQaRQjFUjGpVLtmpZMcl72Lz6OJOWJOOA3OHRcHNf26AJaNbw==}
+  '@koppajs/koppajs-core@3.1.0':
+    resolution: {integrity: sha512-NlKrIva0x0GFccuGdqlJ8Tq+fOJM9zPteLBPdzTb+MVanZfscJXELgUCf+0H43xupOWx3n6wUxBeLSBY2MNR4Q==}
     engines: {node: '>=22', pnpm: '>=10.24.0'}
 
   '@koppajs/koppajs-language-core@0.2.2':
     resolution: {integrity: sha512-1IrKGqS8epjSMKVEtNmbIzOGhmdbZ8sKQ8LSa+tj+Q1o4PNu+wXadBP++/JtImIMN18r1gWHwf1Q4DycvtRQkg==}
     engines: {node: ^22.13.0 || ^24.0.0 || >=26.0.0, npm: '>=10'}
 
-  '@koppajs/koppajs-router@0.1.9':
-    resolution: {integrity: sha512-3PEXhL/HCHT8oE5qr4Y8ISiinKCOe1qIkGvA7JTasCmtUg9ayyse3yytWdZhI8pnPWezlURgLWY+anA4g94mCw==}
+  '@koppajs/koppajs-router@0.2.0':
+    resolution: {integrity: sha512-1z2KMbFynkTXTvlqKxGcu23cSqW0s2t1nLLqBpspwibni6VuKTKu2qXTjBhpo8vOsl53MbPyMBuCrb1sqPh7Wg==}
     engines: {node: '>=22', pnpm: '>=10.24.0'}
 
   '@koppajs/koppajs-vite-plugin@2.0.1':
@@ -1412,13 +1412,13 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@koppajs/koppajs-core@3.0.12': {}
+  '@koppajs/koppajs-core@3.1.0': {}
 
   '@koppajs/koppajs-language-core@0.2.2':
     dependencies:
       typescript: 6.0.3
 
-  '@koppajs/koppajs-router@0.1.9': {}
+  '@koppajs/koppajs-router@0.2.0': {}
 
   '@koppajs/koppajs-vite-plugin@2.0.1(vite@8.3.5(@types/node@22.20.5)(esbuild@0.28.2)(sass@1.107.1))':
     dependencies:

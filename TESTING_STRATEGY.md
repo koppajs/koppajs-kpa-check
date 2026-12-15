@@ -37,7 +37,7 @@ Purpose:
 - verify mixed file and directory target behavior
 - verify real integration with `KpaWorkspaceGraph`
 - verify the same explicit-state component through CLI analysis and a Vite 8
-  production build with published Core 3.0.11, Router 0.1.8, and plugin 2.0.0
+  production build with published Core 3.1.0, Router 0.2.0, and plugin 2.0.1
   (build compatibility only, not browser rendering or navigation)
 - verify workspace registrations discovered through `Core.take(...)`
 - verify imported component APIs surfaced through typed `Emits` / `Slots`
